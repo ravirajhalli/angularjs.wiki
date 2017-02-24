@@ -11,3 +11,4 @@ Now it is not big steepness - to shoot the videos from the mobile phone. Youtube
 There is such known principle of Pareto. When 20% of active time yield 80% of result. For example, from 20% of clients of purchase make 80%. This rule works in any spheres. For example, 20% of things we carry 80% of time.
 
 Bypassed this rule and Youtube. The experienced owner of the channel on Youtube will tell that 80% of its traffic give it 20% of video which it regularly exposes.
+_Try different methods of a presentation of your video_. Change clothes, hairstyles, a background, the room. Do the three-dimensional presentations, meetings with answers to questions.
